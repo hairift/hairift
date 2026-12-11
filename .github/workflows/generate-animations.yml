@@ -36,9 +36,11 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
           publish_branch: output
+          user_name: "hairift"
+          user_email: "hairift@gmail.com"
           force_orphan: false
           keep_files: true
-          commit_message: "ci: perbarui animasi snake [skip ci]"
+          commit_message: "chore: perbarui animasi snake [skip ci]"
 
   generate-pacman:
     name: Generate Pacman Animation
@@ -63,6 +65,8 @@ jobs:
           github_token: ${{ secrets.GITHUB_TOKEN }}
           publish_dir: ./dist
           publish_branch: output
+          user_name: "hairift"
+          user_email: "hairift@gmail.com"
           force_orphan: false
           keep_files: true
-          commit_message: "ci: perbarui animasi pacman [skip ci]"
+          commit_message: "chore: perbarui animasi pacman [skip ci]"

@@ -10,7 +10,7 @@ on:
 
 jobs:
   build:
-    name: Generate 3D Contribution
+    name: Generate 3D Contribution & Stats
     runs-on: ubuntu-latest
     timeout-minutes: 15
     permissions:
@@ -26,10 +26,21 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
           USERNAME: ${{ github.repository_owner }}
 
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Update All-Languages SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_USERNAME: ${{ github.repository_owner }}
+        run: python scripts/generate_all_langs_svg.py
+
       - name: Commit & Push
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name "hairift"
+          git config user.email "hairift@gmail.com"
           git add -A .
-          git commit -m "ci: perbarui 3D contribution graph [skip ci]" || exit 0
+          git commit -m "chore: perbarui 3D contribution graph & statistik bahasa [skip ci]" || exit 0
           git push
