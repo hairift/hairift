@@ -44,6 +44,7 @@ jobs:
 
   generate-pacman:
     name: Generate Pacman Animation
+    needs: generate-snake
     runs-on: ubuntu-latest
     timeout-minutes: 20
     permissions:
