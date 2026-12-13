@@ -7,14 +7,14 @@
   <clipPath id="barClip"><rect x="28" y="56" width="824" height="10" rx="5" ry="5"/></clipPath>
 </defs>
 <rect x="0.5" y="0.5" width="879" height="417" rx="12" ry="12" fill="url(#bgGrad)" stroke="#292e42" stroke-width="1"/>
-<text x="28" y="34" fill="#70a5fd" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Semua Bahasa &amp; Teknologi (36 Bahasa di 30 Repo)</text>
+<text x="28" y="34" fill="#70a5fd" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Semua Bahasa &amp; Teknologi (36 Bahasa di 31 Repo)</text>
 <text x="852" y="34" text-anchor="end" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">@hairift | Auto-Updated</text>
 <g clip-path="url(#barClip)">
   <rect x="28.00" y="56" width="412.81" height="10" fill="#7f8ea3"/>
   <rect x="440.81" y="56" width="123.29" height="10" fill="#f34b7d"/>
   <rect x="564.10" y="56" width="57.43" height="10" fill="#3572A5"/>
   <rect x="621.53" y="56" width="38.96" height="10" fill="#f1e05a"/>
-  <rect x="660.49" y="56" width="31.22" height="10" fill="#4F5D95"/>
+  <rect x="660.48" y="56" width="31.22" height="10" fill="#4F5D95"/>
   <rect x="691.71" y="56" width="26.11" height="10" fill="#3178c6"/>
   <rect x="717.82" y="56" width="16.14" height="10" fill="#b07219"/>
   <rect x="733.96" y="56" width="14.89" height="10" fill="#41b883"/>
