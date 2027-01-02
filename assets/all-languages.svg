@@ -7,36 +7,36 @@
   <clipPath id="barClip"><rect x="28" y="56" width="824" height="10" rx="5" ry="5"/></clipPath>
 </defs>
 <rect x="0.5" y="0.5" width="879" height="521" rx="12" ry="12" fill="url(#bgGrad)" stroke="#292e42" stroke-width="1"/>
-<text x="28" y="34" fill="#70a5fd" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Semua Bahasa &amp; Teknologi (47 Bahasa di 64 Repo)</text>
+<text x="28" y="34" fill="#70a5fd" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="17" font-weight="700">Semua Bahasa &amp; Teknologi (47 Bahasa di 67 Repo)</text>
 <text x="852" y="34" text-anchor="end" fill="#a9b1d6" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12" font-weight="600">@hairift | Auto-Updated</text>
 <g clip-path="url(#barClip)">
-  <rect x="28.00" y="56" width="371.38" height="10" fill="#7f8ea3"/>
-  <rect x="399.38" y="56" width="107.48" height="10" fill="#f1e05a"/>
-  <rect x="506.86" y="56" width="62.94" height="10" fill="#f34b7d"/>
-  <rect x="569.80" y="56" width="47.19" height="10" fill="#3178c6"/>
-  <rect x="616.99" y="56" width="34.71" height="10" fill="#3572A5"/>
-  <rect x="651.70" y="56" width="31.29" height="10" fill="#00ADD8"/>
-  <rect x="682.99" y="56" width="15.00" height="10" fill="#4F5D95"/>
-  <rect x="697.99" y="56" width="12.88" height="10" fill="#ff3e00"/>
-  <rect x="710.88" y="56" width="11.58" height="10" fill="#178600"/>
-  <rect x="722.45" y="56" width="10.98" height="10" fill="#dea584"/>
-  <rect x="733.43" y="56" width="10.69" height="10" fill="#89e051"/>
-  <rect x="744.12" y="56" width="9.04" height="10" fill="#563d7c"/>
-  <rect x="753.17" y="56" width="8.03" height="10" fill="#b07219"/>
-  <rect x="761.20" y="56" width="7.20" height="10" fill="#41b883"/>
-  <rect x="768.40" y="56" width="5.82" height="10" fill="#e34c26"/>
-  <rect x="774.22" y="56" width="5.69" height="10" fill="#F05138"/>
-  <rect x="779.91" y="56" width="5.66" height="10" fill="#7aa2f7"/>
-  <rect x="785.57" y="56" width="5.35" height="10" fill="#00B4AB"/>
-  <rect x="790.92" y="56" width="4.18" height="10" fill="#6e4a7e"/>
-  <rect x="795.10" y="56" width="4.13" height="10" fill="#A97BFF"/>
-  <rect x="799.24" y="56" width="3.22" height="10" fill="#ff5a03"/>
+  <rect x="28.00" y="56" width="370.05" height="10" fill="#7f8ea3"/>
+  <rect x="398.05" y="56" width="107.96" height="10" fill="#f1e05a"/>
+  <rect x="506.01" y="56" width="62.72" height="10" fill="#f34b7d"/>
+  <rect x="568.73" y="56" width="47.02" height="10" fill="#3178c6"/>
+  <rect x="615.75" y="56" width="34.63" height="10" fill="#3572A5"/>
+  <rect x="650.38" y="56" width="31.18" height="10" fill="#00ADD8"/>
+  <rect x="681.56" y="56" width="14.95" height="10" fill="#4F5D95"/>
+  <rect x="696.51" y="56" width="12.83" height="10" fill="#ff3e00"/>
+  <rect x="709.35" y="56" width="11.53" height="10" fill="#178600"/>
+  <rect x="720.88" y="56" width="10.94" height="10" fill="#dea584"/>
+  <rect x="731.82" y="56" width="10.65" height="10" fill="#89e051"/>
+  <rect x="742.48" y="56" width="9.65" height="10" fill="#b07219"/>
+  <rect x="752.13" y="56" width="9.23" height="10" fill="#563d7c"/>
+  <rect x="761.35" y="56" width="7.18" height="10" fill="#41b883"/>
+  <rect x="768.53" y="56" width="5.80" height="10" fill="#e34c26"/>
+  <rect x="774.33" y="56" width="5.67" height="10" fill="#F05138"/>
+  <rect x="780.00" y="56" width="5.64" height="10" fill="#7aa2f7"/>
+  <rect x="785.64" y="56" width="5.34" height="10" fill="#00B4AB"/>
+  <rect x="790.97" y="56" width="4.17" height="10" fill="#6e4a7e"/>
+  <rect x="795.14" y="56" width="4.12" height="10" fill="#A97BFF"/>
+  <rect x="799.26" y="56" width="3.21" height="10" fill="#ff5a03"/>
   <rect x="802.46" y="56" width="1.94" height="10" fill="#427819"/>
   <rect x="804.40" y="56" width="1.90" height="10" fill="#f7523f"/>
   <rect x="806.30" y="56" width="1.90" height="10" fill="#DA3434"/>
   <rect x="808.21" y="56" width="1.90" height="10" fill="#44a51c"/>
   <rect x="810.11" y="56" width="1.90" height="10" fill="#6E4C13"/>
-  <rect x="812.01" y="56" width="1.90" height="10" fill="#7aa2f7"/>
+  <rect x="812.02" y="56" width="1.90" height="10" fill="#7aa2f7"/>
   <rect x="813.92" y="56" width="1.90" height="10" fill="#701516"/>
   <rect x="815.82" y="56" width="1.90" height="10" fill="#DA5B0B"/>
   <rect x="817.73" y="56" width="1.90" height="10" fill="#ecdebe"/>
@@ -60,22 +60,22 @@
 </g>
 <circle cx="34.0" cy="90.0" r="5" fill="#7f8ea3"/>
 <text x="45.0" y="94.0" fill="#c0caf5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">C</text>
-<text x="286.7" y="94.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">47.3% (12r)</text>
+<text x="286.7" y="94.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">47.2% (12r)</text>
 <circle cx="308.7" cy="90.0" r="5" fill="#f1e05a"/>
 <text x="319.7" y="94.0" fill="#c0caf5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">JavaScript</text>
-<text x="561.3" y="94.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">13.7% (38r)</text>
+<text x="561.3" y="94.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">13.8% (39r)</text>
 <circle cx="583.3" cy="90.0" r="5" fill="#f34b7d"/>
 <text x="594.3" y="94.0" fill="#c0caf5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">C++</text>
-<text x="836.0" y="94.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">8.02% (9r)</text>
+<text x="836.0" y="94.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">7.99% (9r)</text>
 <circle cx="34.0" cy="116.0" r="5" fill="#3178c6"/>
 <text x="45.0" y="120.0" fill="#c0caf5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">TypeScript</text>
-<text x="286.7" y="120.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">6.02% (19r)</text>
+<text x="286.7" y="120.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">5.99% (19r)</text>
 <circle cx="308.7" cy="116.0" r="5" fill="#3572A5"/>
 <text x="319.7" y="120.0" fill="#c0caf5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Python</text>
-<text x="561.3" y="120.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">4.42% (30r)</text>
+<text x="561.3" y="120.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">4.41% (30r)</text>
 <circle cx="583.3" cy="116.0" r="5" fill="#00ADD8"/>
 <text x="594.3" y="120.0" fill="#c0caf5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Go</text>
-<text x="836.0" y="120.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">3.99% (4r)</text>
+<text x="836.0" y="120.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">3.97% (4r)</text>
 <circle cx="34.0" cy="142.0" r="5" fill="#4F5D95"/>
 <text x="45.0" y="146.0" fill="#c0caf5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">PHP</text>
 <text x="286.7" y="146.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">1.91% (5r)</text>
@@ -84,19 +84,19 @@
 <text x="561.3" y="146.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">1.64% (3r)</text>
 <circle cx="583.3" cy="142.0" r="5" fill="#178600"/>
 <text x="594.3" y="146.0" fill="#c0caf5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">C#</text>
-<text x="836.0" y="146.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">1.48% (7r)</text>
+<text x="836.0" y="146.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">1.47% (7r)</text>
 <circle cx="34.0" cy="168.0" r="5" fill="#dea584"/>
 <text x="45.0" y="172.0" fill="#c0caf5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Rust</text>
-<text x="286.7" y="172.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">1.40% (6r)</text>
+<text x="286.7" y="172.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">1.39% (6r)</text>
 <circle cx="308.7" cy="168.0" r="5" fill="#89e051"/>
 <text x="319.7" y="172.0" fill="#c0caf5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Shell</text>
 <text x="561.3" y="172.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">1.36% (16r)</text>
-<circle cx="583.3" cy="168.0" r="5" fill="#563d7c"/>
-<text x="594.3" y="172.0" fill="#c0caf5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">CSS</text>
-<text x="836.0" y="172.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">1.15% (30r)</text>
-<circle cx="34.0" cy="194.0" r="5" fill="#b07219"/>
-<text x="45.0" y="198.0" fill="#c0caf5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Java</text>
-<text x="286.7" y="198.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">1.02% (6r)</text>
+<circle cx="583.3" cy="168.0" r="5" fill="#b07219"/>
+<text x="594.3" y="172.0" fill="#c0caf5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Java</text>
+<text x="836.0" y="172.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">1.23% (7r)</text>
+<circle cx="34.0" cy="194.0" r="5" fill="#563d7c"/>
+<text x="45.0" y="198.0" fill="#c0caf5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">CSS</text>
+<text x="286.7" y="198.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">1.18% (31r)</text>
 <circle cx="308.7" cy="194.0" r="5" fill="#41b883"/>
 <text x="319.7" y="198.0" fill="#c0caf5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Vue</text>
 <text x="561.3" y="198.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">0.92% (4r)</text>
@@ -105,7 +105,7 @@
 <text x="836.0" y="198.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">0.74% (30r)</text>
 <circle cx="34.0" cy="220.0" r="5" fill="#F05138"/>
 <text x="45.0" y="224.0" fill="#c0caf5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Swift</text>
-<text x="286.7" y="224.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">0.73% (4r)</text>
+<text x="286.7" y="224.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">0.72% (4r)</text>
 <circle cx="308.7" cy="220.0" r="5" fill="#7aa2f7"/>
 <text x="319.7" y="224.0" fill="#c0caf5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Pascal</text>
 <text x="561.3" y="224.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">0.72% (1r)</text>
@@ -117,7 +117,7 @@
 <text x="286.7" y="250.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">0.53% (1r)</text>
 <circle cx="308.7" cy="246.0" r="5" fill="#A97BFF"/>
 <text x="319.7" y="250.0" fill="#c0caf5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Kotlin</text>
-<text x="561.3" y="250.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">0.53% (6r)</text>
+<text x="561.3" y="250.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">0.52% (6r)</text>
 <circle cx="583.3" cy="246.0" r="5" fill="#ff5a03"/>
 <text x="594.3" y="250.0" fill="#c0caf5" font-family="Segoe UI, Ubuntu, Helvetica, Arial, sans-serif" font-size="12.5" font-weight="600">Astro</text>
 <text x="836.0" y="250.0" text-anchor="end" fill="#7aa2f7" font-family="Consolas, Monaco, monospace" font-size="11.5">0.41% (3r)</text>
